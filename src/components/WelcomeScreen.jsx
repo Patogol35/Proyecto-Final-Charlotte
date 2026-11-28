@@ -34,7 +34,7 @@ export default function WelcomeScreen({
   const isEnglish = language === "en";
 
   const text = {
-    title: isEnglish ? "Interactive Quiz" : "Quiz Interactivo",
+    title: isEnglish ? "Educational Quiz" : "Quiz Educativo",
     project: isEnglish
       ? "English Final Project"
       : "Proyecto Final de Inglés",
